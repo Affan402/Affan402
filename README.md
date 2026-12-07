@@ -2,7 +2,7 @@
 
 **Full Stack Developer** · CS undergrad at DHA Suffa University · Karachi, Pakistan
 
-I build production web apps with **React, TypeScript, Node.js** and **Docker**: real-time systems, REST APIs and payment integrations. Right now I'm shipping features for a live-commerce platform at **OnScene.pk**.
+I build production web apps with **React, TypeScript, Node.js, Docker** and **AWS**: real-time systems, REST APIs and payment integrations. Right now I'm shipping features for a live-commerce platform at **OnScene.pk**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-affan-shahnawaz-78232419b/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:affan.snz@gmail.com)
@@ -56,7 +56,10 @@ I build production web apps with **React, TypeScript, Node.js** and **Docker**: 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat&logo=mysql&logoColor=white)
 
-**DevOps & Tools**
+**Cloud, DevOps & Tools**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat&logo=amazonec2&logoColor=white)
+![SSM](https://img.shields.io/badge/Systems_Manager-E7157B?style=flat&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
@@ -79,8 +82,8 @@ I build production web apps with **React, TypeScript, Node.js** and **Docker**: 
 ## 📊 GitHub Activity
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Affan402&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Affan402&theme=github_dark&hide_border=true&layout=compact" alt="Top languages" />
+  <img height="165" src="https://affan-readme-stats.vercel.app/api?username=Affan402&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" />
+  <img height="165" src="https://affan-readme-stats.vercel.app/api/top-langs/?username=Affan402&theme=github_dark&hide_border=true&layout=compact" alt="Top languages" />
 </p>
 
 ---
