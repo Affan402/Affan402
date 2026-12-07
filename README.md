@@ -77,14 +77,15 @@ I build production web apps with **React, Node.js, Docker** and **AWS**: real-ti
 
 | Certificate | Issuer | Completed |
 |---|---|---|
-| Python for Data Science & AI: Hands-On Development | IBM | Nov 2025 |
-| Developing Back-End Apps with Node.js and Express | IBM | Oct 2025 |
-| Developing Front-End Apps with React | IBM | Sep 2025 |
-| Introduction to HTML, CSS & JavaScript | IBM | Aug 2025 |
-| Foundations of Cybersecurity | Google | Jul 2025 |
-| Introduction to AI | Google | Jul 2025 |
+| [Python for Data Science & AI: Hands-On Development](https://www.coursera.org/account/accomplishments/verify/95NLK2JZ8SEC) | IBM | Nov 2025 |
+| [Developing Back-End Apps with Node.js and Express](https://www.coursera.org/account/accomplishments/verify/83IMVGPUVLN2) | IBM | Oct 2025 |
+| [Developing Front-End Apps with React](https://www.coursera.org/account/accomplishments/verify/8MT0IKVTNKU4) | IBM | Sep 2025 |
+| [Introduction to HTML, CSS & JavaScript](https://www.coursera.org/account/accomplishments/verify/G140QT6DKVM3) | IBM | Aug 2025 |
+| [Maximize Productivity With AI Tools](https://www.coursera.org/account/accomplishments/verify/F2N8LG24EGF0) | Google | Aug 2025 |
+| [Foundations of Cybersecurity](https://www.coursera.org/account/accomplishments/verify/M0JMLPDKUZMD) | Google | Jul 2025 |
+| [Introduction to AI](https://www.coursera.org/account/accomplishments/verify/WYEFPC5FFD8P) | Google | Jul 2025 |
 
-<sub>All completed on Coursera.</sub>
+<sub>All completed on Coursera. Click a certificate to verify it.</sub>
 
 ---
 
