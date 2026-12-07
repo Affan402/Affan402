@@ -1,43 +1,88 @@
-# 💫 About Me:
-🔭 Currently working on diverse web projects  
-👯 Open to collaborating on **web development** projects  
-🌱 Learning **Full Stack Development**  
-💬 Ask me about **new frameworks and libraries** I’m exploring  
-⚡ Fun fact: The first website ever created is still online — [check it out!](http://info.cern.ch)  
-🌍 Let’s connect and create something amazing together!
+# Hi, I'm Muhammad Affan Shahnawaz 👋
 
+**Full Stack Developer** · CS undergrad at DHA Suffa University · Karachi, Pakistan
 
+I build production web apps with **React, TypeScript, Node.js** and **Docker**: real-time systems, REST APIs and payment integrations. Right now I'm shipping features for a live-commerce platform at **OnScene.pk**.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-affan-shahnawaz-78232419b/) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/affansnz) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/Affan-Shahnawaz) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Affan292005) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@learnsimplecoding9350) 
-
-# 💻 Skills:
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D.svg?style=for-the-badge&logo=node-dot-js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Affan402&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Affan402&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Affan402&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Affan402&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Affan402&limit=5&theme=dark&combine_all_yearly_contributions=true)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-affan-shahnawaz-78232419b/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:affan.snz@gmail.com)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@learnsimplecoding9350)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Affan402&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💼 Experience
+
+**Full Stack Developer** · [OnScene.pk](https://onscene.pk) · *Jan 2026 – Present (Hybrid)*
+- Built seller dashboards and user-facing pages for a live-commerce platform with React, TypeScript and Tailwind CSS. They test at **1.0s LCP, 0.7s FCP and 0 CLS**.
+- Integrated the **JazzCash payment gateway** with idempotent payment requests to prevent duplicate orders.
+- Shipped and debugged features in the Flutter mobile app, with a focus on production stability.
+
+**Assistant Director, Science Olympiad** · Scientek 4.0, Beaconhouse College · *2022 – 2023*
+- Built a Python scoring workflow for 100+ participants and led a 12-member team running a Java competition across 10+ institutions.
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **Realtime Debate Fact-Checker** | Live argument sharing, fallacy detection, credibility scoring, Gemini-powered summaries and counter-arguments, analytics dashboard. Dockerized, with Nginx proxying the API and WebSockets. | React · TypeScript · Node.js · Socket.IO · MongoDB · Gemini API · Docker |
+| **Job Hunt Platform** | Full-stack job board for seekers and recruiters with JWT auth, role-based access, MVC REST APIs and file uploads. | React · Redux Toolkit · Node.js · Express · MongoDB · Tailwind |
+| **Support Ticket Manager** | Ticket CRUD, search and filtering, status workflow, stats and CSV export, built on Next.js Route Handlers. | Next.js · TypeScript · Tailwind · shadcn/ui |
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-005C84?style=flat&logo=mysql&logoColor=white)
+
+**Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=flat&logo=shadcnui&logoColor=white)
+
+**Backend & Data**
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404D59?style=flat&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat&logo=mysql&logoColor=white)
+
+**DevOps & Tools**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+
+---
+
+## 🎓 Education & Certifications
+
+- **BS Computer Science**, DHA Suffa University · *2024 – 2028* · GPA 3.67 · Dean's List (Spring 2025)
+- **IBM:** Python for Data Science, AI & Development · Node.js & Express · React
+- **Google:** Foundations of Cybersecurity
+
+---
+
+## 📊 GitHub Activity
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Affan402&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Affan402&theme=github_dark&hide_border=true&layout=compact" alt="Top languages" />
+</p>
+
+---
+
+📫 **Open to internships, full-stack roles and collaboration.** Reach me at [affan.snz@gmail.com](mailto:affan.snz@gmail.com).
