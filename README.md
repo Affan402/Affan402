@@ -2,7 +2,7 @@
 
 **Full Stack Developer** · CS undergrad at DHA Suffa University · Karachi, Pakistan
 
-I build production web apps with **React, TypeScript, Node.js, Docker** and **AWS**: real-time systems, REST APIs and payment integrations. Right now I'm shipping features for a live-commerce platform at **OnScene.pk**.
+I build production web apps with **React, Node.js, Docker** and **AWS**: real-time systems, REST APIs and payment integrations. Right now I'm shipping features for a live-commerce platform at **OnScene.pk**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-affan-shahnawaz-78232419b/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:affan.snz@gmail.com)
@@ -15,7 +15,7 @@ I build production web apps with **React, TypeScript, Node.js, Docker** and **AW
 **Full Stack Developer** · [OnScene.pk](https://onscene.pk) · *Jan 2026 – Present (Hybrid)*
 - Built seller dashboards and user-facing pages for a live-commerce platform with React, TypeScript and Tailwind CSS. They test at **1.0s LCP, 0.7s FCP and 0 CLS**.
 - Integrated the **JazzCash payment gateway** with idempotent payment requests to prevent duplicate orders.
-- Shipped and debugged features in the Flutter mobile app, with a focus on production stability.
+- Shipped and debugged features in the Flutter mobile app using AI-assisted development, with a focus on production stability.
 
 **Assistant Director, Science Olympiad** · Scientek 4.0, Beaconhouse College · *2022 – 2023*
 - Built a Python scoring workflow for 100+ participants and led a 12-member team running a Java competition across 10+ institutions.
@@ -74,8 +74,17 @@ I build production web apps with **React, TypeScript, Node.js, Docker** and **AW
 ## 🎓 Education & Certifications
 
 - **BS Computer Science**, DHA Suffa University · *2024 – 2028* · GPA 3.67 · Dean's List (Spring 2025)
-- **IBM:** Python for Data Science, AI & Development · Node.js & Express · React
-- **Google:** Foundations of Cybersecurity
+
+| Certificate | Issuer | Completed |
+|---|---|---|
+| Python for Data Science & AI: Hands-On Development | IBM | Nov 2025 |
+| Developing Back-End Apps with Node.js and Express | IBM | Oct 2025 |
+| Developing Front-End Apps with React | IBM | Sep 2025 |
+| Introduction to HTML, CSS & JavaScript | IBM | Aug 2025 |
+| Foundations of Cybersecurity | Google | Jul 2025 |
+| Introduction to AI | Google | Jul 2025 |
+
+<sub>All completed on Coursera.</sub>
 
 ---
 
